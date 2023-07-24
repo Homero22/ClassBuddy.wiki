@@ -6,7 +6,6 @@ MÓDULOS DEL SISTEMA
 Puedes Gestionar:
 MATERIAS
 ![image](https://github.com/Homero22/ClassBuddy/assets/100163906/84b63ee4-774d-44ea-ac4c-4d5e487d1502)
-![image](https://github.com/Homero22/ClassBuddy/assets/100163906/e161ac43-ad63-4f24-aa09-d10aa9de9275)
 
 HORARIOS
 APUNTES
