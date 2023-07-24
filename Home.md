@@ -8,8 +8,14 @@ MATERIAS
 ![image](https://github.com/Homero22/ClassBuddy/assets/100163906/84b63ee4-774d-44ea-ac4c-4d5e487d1502)
 
 HORARIOS
+![image](https://github.com/Homero22/ClassBuddy/assets/100163906/7946dc85-e539-4520-ba77-81b40ae7751b)
+
 APUNTES
-CONTENIDOS
+![image](https://github.com/Homero22/ClassBuddy/assets/100163906/f1ed0d5d-9c72-49b6-b7b5-1a85d3194518)
+
+TAREAS
+![image](https://github.com/Homero22/ClassBuddy/assets/100163906/188fd7db-62cf-4781-aa0e-d7a11284801d)
+
 
 
 ACCESO A LA DOCUMENTACIÓN 
