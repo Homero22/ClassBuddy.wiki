@@ -17,6 +17,6 @@ TAREAS
 ![image](https://github.com/Homero22/ClassBuddy/assets/100163906/188fd7db-62cf-4781-aa0e-d7a11284801d)
 
 
-ACCESO A LA DOCUMENTACIÓN:
-https://liveespochedu.sharepoint.com/:w:/s/GrupoAplicaciones2/ETB4F4fK_ONCswB7tOKMJIoBLYu9mSmDZg-6dBUTJOYKEA?e=cT1FRG
+[DOCUMENTACIÓN CLASSBUDDY](https://liveespochedu.sharepoint.com/:w:/s/GrupoAplicaciones2/ETB4F4fK_ONCswB7tOKMJIoBLYu9mSmDZg-6dBUTJOYKEA?e=cT1FRG)
+
 
