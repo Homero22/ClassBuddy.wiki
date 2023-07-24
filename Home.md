@@ -2,7 +2,7 @@
 
 ClassBuddy es una aplicación de agenda escolar que te permite administrar tus materias, apuntes, tareas. Además puedes generar contenido con IA en base a tus apuntes!.
 
-HAZ [CLICK AQUÍ](https://agenda-escolar.vercel.app/auth/ingreso)PARA INGRESAR A LA APLICACIÓN
+HAZ [CLICK AQUÍ](https://agenda-escolar.vercel.app/auth/ingreso)  PARA INGRESAR A LA APLICACIÓN
 
 MÓDULOS DEL SISTEMA
 Puedes Gestionar:
